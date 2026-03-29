@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section style="padding-top: 150px; background: var(--surface);">
+    <div class="container" style="text-align: center;">
+        <h2 style="text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.2em; color: var(--primary); margin-bottom: 1rem;">Thought Leadership</h2>
+        <h1>Insights that Matter</h1>
+        <p style="max-width: 700px; margin: 0 auto;">Analyzing the startup ecosystem through a lens of sustainability, strategy, and financial rigor.</p>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <div class="card-grid">
+            <div class="card reveal" style="padding: 3rem;">
+                <span style="font-size: 0.75rem; letter-spacing: 0.15em; color: var(--primary); font-weight: 700; text-transform: uppercase;">Strategy</span>
+                <h4 style="margin: 1.5rem 0; font-size: 1.3rem;">The Unseen Traps of Rapid Scaling</h4>
+                <p style="font-size: 1rem; margin-bottom: 2rem;">Why some of the fastest-growing startups fail before they reach their full potential.</p>
+                <a href="#" style="color: var(--primary); text-decoration: none; margin-top: auto; font-weight: 700; font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase;">Read Article →</a>
+            </div>
+            
+            <div class="card reveal" style="padding: 3rem;">
+                <span style="font-size: 0.75rem; letter-spacing: 0.15em; color: var(--primary); font-weight: 700; text-transform: uppercase;">Finance</span>
+                <h4 style="margin: 1.5rem 0; font-size: 1.3rem;">The Future of Unit Economics</h4>
+                <p style="font-size: 1rem; margin-bottom: 2rem;">How the next decade will redefine what a "successful" business model actually looks like.</p>
+                <a href="#" style="color: var(--primary); text-decoration: none; margin-top: auto; font-weight: 700; font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase;">Read Article →</a>
+            </div>
+            
+            <div class="card reveal" style="padding: 3rem;">
+                <span style="font-size: 0.75rem; letter-spacing: 0.15em; color: var(--primary); font-weight: 700; text-transform: uppercase;">Growth</span>
+                <h4 style="margin: 1.5rem 0; font-size: 1.3rem;">Anti-Fragile Ecosystems</h4>
+                <p style="font-size: 1rem; margin-bottom: 2rem;">Strategic pivots that have saved multi-billion dollar startups from extinction.</p>
+                <a href="#" style="color: var(--primary); text-decoration: none; margin-top: auto; font-weight: 700; font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase;">Read Article →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section style="background: var(--surface); padding: 100px 0;">
+    <div class="container" style="text-align: center;">
+        <h2 style="margin-bottom: 2.5rem;">Weekly Strategic Brief</h2>
+        <div style="max-width: 500px; margin: 0 auto; display: flex; gap: 1rem; padding: 0.4rem; background: var(--bg); border: 1px solid var(--border); border-radius: 4px;">
+            <input type="email" placeholder="Email Address" style="flex: 1; padding: 0.8rem 1.2rem; border: none; background: transparent; color: var(--text); outline: none;">
+            <button class="btn btn-primary" style="padding: 0.8rem 1.5rem;">Join</button>
+        </div>
+    </div>
+</section>
+{% endblock %}

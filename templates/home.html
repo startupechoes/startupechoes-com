@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container hero-grid">
+        <div class="hero-content reveal">
+            <h1>Build a Startup That <br><span style="color: var(--primary);">Actually Works</span></h1>
+            <p>Strategic and financial advisory for startups aiming for long-term sustainability and scale. We architect your growth from the ground up.</p>
+            <div style="display: flex; gap: 1.5rem; flex-wrap: wrap; margin-top: 1rem;">
+                <a href="mailto:growth@startupechoes.com" class="btn btn-primary">Book Consultation</a>
+                <a href="https://wa.me/916207852611?text=Hi%20I%20want%20to%20discuss%20my%20startup" class="btn btn-outline" target="_blank">WhatsApp Us</a>
+            </div>
+        </div>
+        <!-- Interactive 3D Particle Sphere -->
+        <div class="hero-visual-container reveal">
+            <canvas class="particle-canvas" data-radius="185"></canvas>
+        </div>
+    </div>
+</section>
+
+<!-- Problem Section -->
+<section id="why-us" style="background: var(--surface);">
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 8rem;" class="reveal">
+            <h2 style="text-transform: uppercase; font-size: 0.9rem; letter-spacing: 0.25em; color: var(--primary); margin-bottom: 1.5rem;">The Problem</h2>
+            <h1>Why 90% of Startups <span style="color: var(--primary);">Fail</span></h1>
+        </div>
+        
+        <div class="card-grid">
+            <div class="card reveal">
+                <span class="card-number">01</span>
+                <h4>Fragile Financials</h4>
+                <p>Startups often burn through capital without a clear path to profitability, leading to sudden collapses.</p>
+            </div>
+            <div class="card reveal">
+                <span class="card-number">02</span>
+                <h4>Poor Strategy</h4>
+                <p>Executing without a validated business model often results in products that the market doesn't need.</p>
+            </div>
+            <div class="card reveal">
+                <span class="card-number">03</span>
+                <h4>Operational Chaos</h4>
+                <p>Scaling too fast without robust internal processes leads to inefficiencies and terminal decline.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Solution Section -->
+<section class="reveal">
+    <div class="container">
+        <div class="hero-grid" style="align-items: flex-start;">
+            <div>
+                <h2 style="text-transform: uppercase; font-size: 0.9rem; letter-spacing: 0.25em; color: var(--primary); margin-bottom: 1.5rem;">Our Solution</h2>
+                <h1>Strategic <span style="color: var(--primary);">Precision</span></h1>
+                <p style="margin-bottom: 3.5rem;">We bridge the gap between innovation and sustainability by providing institutional-grade strategic and financial insights tailored for the startup ecosystem.</p>
+                <a href="/about" class="btn btn-outline">Read Our Vision</a>
+            </div>
+            <div style="padding-top: 2rem;">
+                <p style="margin-bottom: 3rem; color: var(--text);">We don't just advise; we partner with founders to build resilient foundations. From unit economics to board-level strategy, we are the architects of your growth.</p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; margin-top: 4rem;">
+                    <div>
+                        <h4 style="color: var(--primary); font-size: 3.2rem; margin-bottom: 0.8rem; font-weight: 800;">10x</h4>
+                        <p style="font-size: 1rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em;">Efficiency Impact</p>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--primary); font-size: 3.2rem; margin-bottom: 0.8rem; font-weight: 800;">35+</h4>
+                        <p style="font-size: 1rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em;">Global Startups</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Final CTA -->
+<section style="background: var(--primary); color: white; border-radius: 4px; margin: 0 2rem 5rem; text-align: center; border: none;">
+    <div class="container" style="padding: 120px 0;">
+        <h1 style="color: white; margin-bottom: 2.5rem;">Ready to Build Resilience?</h1>
+        <p style="color: white; font-size: 1.6rem; max-width: 700px; margin: 0 auto 4rem; opacity: 0.95;">Join the next generation of resilient startups building sustainable impact.</p>
+        <a href="mailto:growth@startupechoes.com" class="btn btn-outline" style="background: white; color: var(--primary) !important; border: none; font-weight: 800;">Book Consultation</a>
+    </div>
+</section>
+{% endblock %}
